@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index version="1" name="MP3 (FLAME)" commit="6c4fd9c3cd61351a95cc4a64c5916a3b5a611638">
+  <metadata>
+    <description><![CDATA[{\rtf1\ansi\deff0 Adds MP3 (FLAME) to the Format list in REAPER's Render dialog. It encodes with FLAME, Marco Arment's tuned version of the LAME MP3 encoder, at a constant bitrate (32 to 320 kbps). It works like REAPER's own MP3 format: bitrate and quality in the format's settings, render presets, and tags from Render Metadata.\par\par Restart REAPER after installing, then choose MP3 (FLAME) under Format in File > Render. macOS 11 or later, Apple silicon and Intel. Tested on REAPER 7.82 on macOS.\par\par }]]></description>
+    <link rel="website">https://github.com/joelyeaton/reaper-flame-reapack</link>
+  </metadata>
+  <category name="Extensions">
+    <reapack name="reaper_flame.ext" type="extension" desc="MP3 (FLAME) render format">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0 Adds MP3 (FLAME) to the Format list in REAPER's Render dialog. It encodes with FLAME, Marco Arment's tuned version of the LAME MP3 encoder, at a constant bitrate (32 to 320 kbps). It works like REAPER's own MP3 format: bitrate and quality in the format's settings, render presets, and tags from Render Metadata.\par\par Restart REAPER after installing, then choose MP3 (FLAME) under Format in File > Render. macOS 11 or later, Apple silicon and Intel. Tested on REAPER 7.82 on macOS.\par\par }]]></description>
+        <link rel="website">https://github.com/joelyeaton/reaper-flame-reapack</link>
+      </metadata>
+      <version name="1.0.0" author="joelyeaton" time="2026-12-23T01:35:36Z">
+        <changelog><![CDATA[First release: MP3 (FLAME) in REAPER's Render dialog, constant bitrate 32 to 320 kbps (default 80), quality 2 (FLAME's default) or 5, tags from Render Metadata like REAPER's own MP3 format. Universal: Apple silicon and Intel, macOS 11 or later.]]></changelog>
+        <source platform="darwin" file="reaper_flame.dylib">https://raw.githubusercontent.com/joelyeaton/reaper-flame-reapack/6c4fd9c3cd61351a95cc4a64c5916a3b5a611638/reaper_flame.dylib</source>
+        <source platform="darwin" file="FLAME/libflame.dylib">https://raw.githubusercontent.com/joelyeaton/reaper-flame-reapack/6c4fd9c3cd61351a95cc4a64c5916a3b5a611638/FLAME/libflame.dylib</source>
+        <source platform="darwin" file="FLAME/COPYING">https://raw.githubusercontent.com/joelyeaton/reaper-flame-reapack/6c4fd9c3cd61351a95cc4a64c5916a3b5a611638/FLAME/COPYING</source>
+        <source platform="darwin" file="FLAME/COMMIT">https://raw.githubusercontent.com/joelyeaton/reaper-flame-reapack/6c4fd9c3cd61351a95cc4a64c5916a3b5a611638/FLAME/COMMIT</source>
+      </version>
+    </reapack>
+  </category>
+</index>
